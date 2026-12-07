@@ -151,7 +151,7 @@ section + section, .hero-band + section { margin-top: 64px; }
   margin-inline: calc(50% - 50vw); margin-top: -48px;
   background: #18222d; color: #f2f4f1; color-scheme: dark;
 }
-.hero-band.has-photo { background: #18222d url("assets/himalaya.jpg") center 45% / cover no-repeat; }
+.hero-band.has-photo { background: #18222d url("assets/images/home-mountain-background.jpg") center 45% / cover no-repeat; }
 .hero-band.has-photo #ridge { display: none; }
 #ridge { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -2; }
 .hero-shade {
@@ -1088,6 +1088,78 @@ main.wrap { font-size:18px; }
 }
 </style>
 
+
+<style id="teaching-about-gallery-adjustments">
+.home-research-snapshot {
+  margin-top: 18px;
+  padding: 15px 16px 16px;
+  border-left: 2px solid var(--accent, #c58c58);
+  background: rgba(255,255,255,.035);
+}
+.snapshot-label {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+.snapshot-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.snapshot-tags span {
+  display: inline-block;
+  padding: 5px 8px;
+  border: 1px solid rgba(190,198,197,.22);
+  border-radius: 3px;
+  color: var(--ink);
+  font-size: 12px;
+  line-height: 1.35;
+}
+.teaching-section {
+  margin: 28px 0 34px;
+}
+.teaching-section > h3 {
+  margin: 0 0 14px;
+  color: var(--ink);
+  font-size: 21px;
+}
+.teaching-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.teaching-item {
+  min-width: 0;
+  padding: 17px 18px;
+  border: 1px solid var(--rule, rgba(180,195,200,.25));
+  border-radius: 8px;
+  background: var(--surface, rgba(255,255,255,.025));
+}
+.teaching-item .course-code {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .08em;
+}
+.teaching-item h4 {
+  margin: 0;
+  color: var(--ink);
+  font-size: 16px;
+  line-height: 1.5;
+  font-weight: 600;
+}
+@media(max-width:700px) {
+  .teaching-list { grid-template-columns: 1fr; }
+  .home-research-snapshot { margin-top: 14px; }
+}
+</style>
+
 </head>
 <body>
 
@@ -1103,7 +1175,7 @@ main.wrap { font-size:18px; }
 <div class="university-lockup"><span><b>DEPARTMENT OF APPLIED GEOLOGY</b><small>Dibrugarh University, Assam, India</small></span><img class="brand-logo" src="assets/images/department-applied-geology.jpg" alt="Department of Applied Geology building, Dibrugarh University" width="240" height="240"></div>
 <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="site-nav">Menu</button>
 <nav class="nav reference-nav" id="site-nav" aria-label="Main">
-<div class="nav-main"><a href="#home">Home</a><a href="#about">About</a><a href="#research">Research</a><a href="#group">Group</a><a href="#publications">Publications</a><a href="#collaborations">Collaborations</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></div>
+<div class="nav-main"><a href="#home">Home</a><a href="#about">About</a><a href="#research">Research</a><a href="#group">Group</a><a href="#publications">Publications</a><a href="#teaching">Teaching</a><a href="#collaborations">Collaborations</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></div>
 <div class="nav-secondary"><a href="#prospective">Join this Group</a><span>|</span></div></nav></div></header>
 
 <main class="wrap">
@@ -1112,12 +1184,21 @@ main.wrap { font-size:18px; }
 <div class="view" data-view="home">
 <section class="reference-hero" id="hero-band">
 <div class="hero-mountain-art" aria-hidden="true"></div><div class="hero-darken"></div>
-<div class="reference-hero-copy"><p class="hero-overline">DEPARTMENT OF APPLIED GEOLOGY · DIBRUGARH UNIVERSITY</p><h1>Dr. Purbajyoti Phukon</h1><p class="hero-role">Metamorphic Petrologist</p><div class="hero-rule"></div><p class="hero-credentials">Assistant Professor <span>│</span> Fulbright Fellow</p><p class="hero-affiliation">Department of Applied Geology<br>Dibrugarh University, Assam, India</p><div class="hero-actions"><a href="#research">Explore Research</a><a href="#about">About the Researcher</a></div></div>
+<div class="reference-hero-copy"><p class="hero-overline">DEPARTMENT OF APPLIED GEOLOGY · DIBRUGARH UNIVERSITY</p><h1>Dr. Purbajyoti Phukon</h1><p class="hero-role">Petrologist</p><div class="hero-rule"></div><p class="hero-credentials">Assistant Professor <span>│</span> Fulbright Fellow</p><p class="hero-affiliation">Department of Applied Geology<br>Dibrugarh University, Assam, India</p><div class="hero-actions"><a href="#research">Explore Research</a><a href="#about">About the Researcher</a></div></div>
 <div class="hero-science-collage hero-portrait" aria-label="Portrait of Dr. Purbajyoti Phukon"><img src="assets/images/purbajyoti-phukon.jpg" alt="Dr. Purbajyoti Phukon, Assistant Professor, Department of Applied Geology, Dibrugarh University"></div></section>
 
 <section class="home-dashboard">
 <aside class="home-profile"><p class="dashboard-eyebrow">Researcher</p><h2>Dr. Purbajyoti Phukon</h2><p>Dr. Purbajyoti Phukon is an Assistant Professor in the Department of Applied Geology at Dibrugarh University, Assam, India, and a Fulbright Fellow. </p>
-<div class="profile-link-list"><a href="https://scholar.google.com/citations?user=vQPaCTkAAAAJ&amp;hl=en" target="_blank" rel="noopener"><b>GS</b> Google Scholar</a><a href="https://www.researchgate.net/profile/Purbajyoti-Phukon" target="_blank" rel="noopener"><b>RG</b> ResearchGate</a><a href="https://www.dibru.ac.in/user-profile/purbajyoti-phukon" target="_blank" rel="noopener"><b>DU</b> University Profile</a><span><b>iD</b> ORCID · link to be added</span></div></aside>
+<div class="profile-link-list"><a href="https://scholar.google.com/citations?user=vQPaCTkAAAAJ&amp;hl=en" target="_blank" rel="noopener"><b>GS</b> Google Scholar</a><a href="https://www.researchgate.net/profile/Purbajyoti-Phukon" target="_blank" rel="noopener"><b>RG</b> ResearchGate</a><a href="https://www.dibru.ac.in/user-profile/purbajyoti-phukon" target="_blank" rel="noopener"><b>DU</b> University Profile</a></div>
+<div class="home-research-snapshot">
+  <span class="snapshot-label">Research at a glance</span>
+  <div class="snapshot-tags">
+    <span>Himalayan Orogeny</span>
+    <span>Crustal Evolution</span>
+    <span>Petrochronology</span>
+    <span>Metamorphic Carbon Cycling</span>
+  </div>
+</div></aside>
 
 <section class="home-research"><div class="dashboard-heading"><span class="heading-mark">⌁</span><h2>Research Interests</h2><i></i></div><div class="home-research-grid">
 <a class="home-research-card himalayan-orogeny-feature" href="#research">
@@ -1157,14 +1238,13 @@ main.wrap { font-size:18px; }
 <div class="view" data-view="about">
   <div class="page-head">
     <p class="label">About</p>
-    <h2>Dr. Purbajyoti Phukon</h2>
-    <p>Assistant Professor · Fulbright Fellow · Department of Applied Geology, Dibrugarh University</p>
+    <h2>Research Profile</h2>
   </div>
   <div class="two-col">
     <div class="stack">
       <section class="stack bio" style="margin-top:0">
-        <p>Dr. Purbajyoti Phukon is a geologist specializing in metamorphic petrology, petrochronology, and tectonic processes operating in convergent continental settings. His research focuses on understanding the evolution of the continental crust through investigations of metamorphic and magmatic processes, crustal melting, deformation, and exhumation.</p>
-        <p>His research experience encompasses the Himalayan orogenic belt and high-grade Precambrian crystalline terrains. He employs an integrated approach that combines field geology, petrography, mineral chemistry, microstructural analysis, trace-element geochemistry of minerals, phase-equilibrium modeling, and monazite, zircon, and titanite U–Pb geochronology to investigate the temporal and petrological evolution of crustal processes. His broader research interests also include metamorphic CO₂ fluxes and critical metal enrichment.</p>
+        <p>Purba is a petrologist specializing in metamorphic petrology, petrochronology, and tectonic processes operating in convergent continental settings. His research focuses on understanding the evolution of the continental crust through investigations of metamorphic and magmatic processes, crustal melting, deformation, and exhumation.</p>
+        <p>His research areas lie in the Himalayan orogenic belt and high-grade Precambrian crystalline terrains. He employs an integrated approach combining field geology, microtexture, mineral chemistry, microstructural analysis, trace-element geochemistry of minerals, phase-equilibrium modeling, and monazite, zircon, and titanite U–Pb petrochronology to investigate the temporal and petrological evolution of crustal processes. His broader research interests also include metamorphic CO₂ fluxes and critical metal and mineralization.</p>
       </section>
 
       <section>
@@ -1509,16 +1589,11 @@ main.wrap { font-size:18px; }
 <div class="view" data-view="gallery">
   <div class="page-head">
     <p class="label">Gallery</p>
-    <h2>Field and lab</h2>
-    <p>Original field photographs, mineral images, geochronology outputs, migmatite textures, photomicrographs, and laboratory images will be added here. Only photographs and research figures supplied by the laboratory will be used.</p>
+    <h2>Gallery</h2>
   </div>
   <div class="gallery">
-    <figure class="tile"><div class="ph"><canvas data-pattern="foliation" aria-hidden="true"></canvas><span>Original image to be added</span></div><figcaption>Fieldwork</figcaption></figure>
-    <figure class="tile"><div class="ph"><canvas data-pattern="melt" aria-hidden="true"></canvas><span>Original image to be added</span></div><figcaption>Outcrops</figcaption></figure>
-    <figure class="tile"><div class="ph"><canvas data-pattern="zircon" aria-hidden="true"></canvas><span>Original image to be added</span></div><figcaption>Minerals, thin sections and photomicrographs</figcaption></figure>
-    <figure class="tile"><div class="ph"><canvas data-pattern="foliation" aria-hidden="true"></canvas><span>Original image to be added</span></div><figcaption>Geochronology and analytical work</figcaption></figure>
-    <figure class="tile"><div class="ph"><canvas data-pattern="melt" aria-hidden="true"></canvas><span>Original image to be added</span></div><figcaption>Conferences</figcaption></figure>
-    <figure class="tile"><div class="ph"><canvas data-pattern="zircon" aria-hidden="true"></canvas><span>Original image to be added</span></div><figcaption>Group</figcaption></figure>
+    <figure class="tile"><div class="ph"><canvas data-pattern="foliation" aria-hidden="true"></canvas><span>Photographs to be added</span></div><figcaption>Group</figcaption></figure>
+    <figure class="tile"><div class="ph"><canvas data-pattern="melt" aria-hidden="true"></canvas><span>Photographs to be added</span></div><figcaption>Geological Field Work</figcaption></figure>
   </div>
 </div>
 
@@ -1551,6 +1626,33 @@ main.wrap { font-size:18px; }
       <p>Beijing, China</p>
     </article>
   </div>
+</div>
+
+<!-- TEACHING -->
+<div class="view" data-view="teaching">
+  <div class="page-head">
+    <p class="label">Teaching</p>
+    <h2>Courses and Academic Training</h2>
+    <p>Teaching contributions in petrology, mineralogy, thermodynamics, geochemistry and field-based geological training.</p>
+  </div>
+  <section class="teaching-section">
+    <h3>Courses</h3>
+    <div class="teaching-list">
+      <article class="teaching-item"><span class="course-code">AGM3.1</span><h4>Fundamentals of Petrology</h4></article>
+      <article class="teaching-item"><span class="course-code">AGC4.4</span><h4>Thermodynamics &amp; Geochemistry</h4></article>
+      <article class="teaching-item"><span class="course-code">AGC6.2</span><h4>Metamorphic Petrology</h4></article>
+      <article class="teaching-item"><span class="course-code">AGDSE9.1</span><h4>Critical Minerals &amp; Strategic Resources: Foundations, Technologies &amp; Policy</h4></article>
+      <article class="teaching-item"><span class="course-code">AGDSC10.2</span><h4>Mineral Optics and Advanced Petrology</h4></article>
+      <article class="teaching-item"><span class="course-code">AGDSE10.1</span><h4>Isotope Geochemistry</h4></article>
+    </div>
+  </section>
+  <section class="teaching-section">
+    <h3>Fieldwork and Research Training</h3>
+    <div class="teaching-list">
+      <article class="teaching-item"><span class="course-code"><span class="icon-label">Field training</span></span><h4>Fieldwork for Graduate and Post-Graduate Students</h4></article>
+      <article class="teaching-item"><span class="course-code"><span class="icon-label">Research training</span></span><h4>Project-Oriented Dissertation for Post-Graduate Students</h4></article>
+    </div>
+  </section>
 </div>
 
 <!-- CONTACT -->
@@ -1704,7 +1806,7 @@ main.wrap { font-size:18px; }
   renderPubs();
 
   /* ---------- Router ---------- */
-  var VIEWS = ["home", "about", "research", "publications", "group", "prospective", "collaborations", "news", "gallery", "contact"];
+  var VIEWS = ["home", "about", "research", "publications", "teaching", "group", "prospective", "collaborations", "news", "gallery", "contact"];
   var nav = document.getElementById("site-nav");
   var menuBtn = document.getElementById("menu-btn");
   function route() {
